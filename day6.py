@@ -10,7 +10,6 @@
 
 # for key, value in server.items():
 #     print(f"{key} : {value}")
-    
 # if server["cpu"] > 80:
 #     server["status"] = "critical"
 # else:
@@ -35,4 +34,3 @@ for server in servers:
         server["status"] = "HEALTHY"
 
     print(f"Server: {server['name']} | CPU: {server['cpu']}% | Status: {server['status']}")
-    

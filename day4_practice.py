@@ -3,18 +3,20 @@
 # check_disk(disk) — prints CRITICAL (above 90), WARNING (above 70), OK (everything else)
 def check_disk(disk):
 
-    if disk>90:
+    if disk > 90:
         print(f"CRITICAL: {disk}%")
-    elif disk>70:
+    elif disk > 70:
         print(f"WARNING: {disk}%")
     else:
         print(f"OK: {disk}%")
+
 
 check_disk(95)
 check_disk(75)
 check_disk(50)
 
 # get_severity(value) — returns "critical" if above 90, "warning" if above 70, "normal" otherwise
+
 
 def get_severity(value):
 
@@ -24,6 +26,7 @@ def get_severity(value):
         return "WARNING"
     else:
         return "NORMAL"
+
 
 result = get_severity(80)
 print(f"STATUS: {result}")

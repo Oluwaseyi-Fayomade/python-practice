@@ -1,4 +1,4 @@
-#Read Files
+# Read Files
 total_lines = 0
 error_count = 0
 warning_count = 0
@@ -11,6 +11,6 @@ with open("/Users/mac/python-practice/sample.log", "r") as f:
         if "WARNING" in line:
             warning_count += 1
 
-print(f"Total Lines    : {total_lines}")  
+print(f"Total Lines    : {total_lines}")
 print(f"Total Errors   : {error_count}")
 print(f"Total Warnings : {warning_count}")

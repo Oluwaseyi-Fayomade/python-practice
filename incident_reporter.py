@@ -2,6 +2,7 @@
 import socket
 from datetime import datetime
 
+
 # Defining basic function
 def get_metrics():
     return {
@@ -11,6 +12,7 @@ def get_metrics():
         "disk": 45.0
 
     }
+
 
 # Function checking the metrics of a system
 def analyse_metrics(metrics):
@@ -24,10 +26,9 @@ def analyse_metrics(metrics):
         issues.append(f"Disk is CRITICAL at {metrics['disk']}%")
     return issues
 
+
 # Defining a new function for reading file and printing errors
 def read_log(filepath):
-
-    #Read Files
     total_lines = 0
     error_count = 0
     warning_count = 0
@@ -41,9 +42,8 @@ def read_log(filepath):
                 warning_count += 1
             if "INFO" in line:
                 info_count += 1
-
     return {
-        "Total Lines": total_lines, 
+        "Total Lines": total_lines,
         "Total Errors": error_count,
         "Total Warnings": warning_count,
         "Info": info_count

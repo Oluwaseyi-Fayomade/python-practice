@@ -8,10 +8,8 @@
 # servers.append("web-06")
 # print(f"Total servers: {len(servers)}")
 
-
-# Loop 
+# Loop
 # servers = ["web-01", "web-02", "web-03", "web-04", "web-05"]
-
 # for server in servers:
 #     print(f"Server: {server}")
 

@@ -1,4 +1,4 @@
-#Day 5 — File reading, counters, string matching
+# Day 5 — File reading, counters, string matching
 
 total_count = 0
 warning_count = 0
@@ -15,10 +15,11 @@ with open("/Users/mac/python-practice/sample.log", "r") as f:
             warning_count += 1
         if "INFO" in line:
             info_count += 1
-print(f"Total Counts    : {total_count}")
-print(f"Warning Counts  : {warning_count}")    
-print(f"Error Counts    : {error_count}")    
-print(f"Info Counts     : {info_count}")    
 
+
+print(f"Total Counts: {total_count}")
+print(f"Warning Counts: {warning_count}")
+print(f"Error Counts: {error_count}")
+print(f"Info Counts: {info_count}")
 if error_count > 0:
-    print(f"ACTION REQUIRED: errors detected")
+    print("ACTION REQUIRED: errors detected")
