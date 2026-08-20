@@ -8,3 +8,4 @@ elif disk_usage>70:
     print(f"WARNING: disk usage is {disk_usage}%")
 else:
     print(f"NORMAL: disk usage is {disk_usage}%")
+    

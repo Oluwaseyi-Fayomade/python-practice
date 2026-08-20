@@ -35,3 +35,4 @@ for server in servers:
         server["status"] = "HEALTHY"
 
     print(f"Server: {server['name']} | CPU: {server['cpu']}% | Status: {server['status']}")
+    

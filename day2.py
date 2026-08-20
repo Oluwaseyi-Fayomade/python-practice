@@ -8,3 +8,4 @@ elif cpu>60:
     print(f"WARNING: CPU at {cpu}%")
 else:
     print(f"OK: CPU at {cpu}%")
+    

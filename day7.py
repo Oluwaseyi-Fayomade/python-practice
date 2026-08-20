@@ -1,3 +1,4 @@
+# Day 7
 def check_server(server):
 
     #CPU STATUS

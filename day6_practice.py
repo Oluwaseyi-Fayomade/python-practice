@@ -1,9 +1,11 @@
+# Day 6
 servers = [
     {"name": "web-01", "memory": 45.2, "disk": 95, "status": "healthy"},
     {"name": "web-02", "memory": 55.2, "disk": 75, "status": "healthy"},
     {"name": "db-01",  "memory": 85.2, "disk": 55, "status": "healthy"},
     {"name": "db-02",  "memory": 75.2, "disk": 85, "status": "healthy"}
 ]
+
 
 for server in servers:
     # Memory check
