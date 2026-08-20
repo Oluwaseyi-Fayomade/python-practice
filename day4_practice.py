@@ -18,9 +18,9 @@ check_disk(50)
 
 def get_severity(value):
 
-    if value>90:
+    if value > 90:
         return "CRITICAL"
-    elif value>70:
+    elif value > 70:
         return "WARNING"
     else:
         return "NORMAL"

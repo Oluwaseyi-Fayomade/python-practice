@@ -19,9 +19,9 @@
 cpu_usages = [55, 96, 77, 89, 43]
 
 for cpu in cpu_usages:
-    if cpu>80:
+    if cpu > 80:
         print(f"CRITICAL: {cpu}")
-    elif cpu>60:
+    elif cpu > 60:
         print(f"WARNING: {cpu}")
     else:
         print(f"OK: {cpu}")

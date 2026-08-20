@@ -3,9 +3,9 @@
 memory_usage = [85, 93, 54, 75, 65, 100]
 
 for memory in memory_usage:
-    if memory>85:
+    if memory > 85:
         print(f"CRITICAL: {memory}")
-    elif memory>65:
+    elif memory > 65:
         print(f"WARNING: {memory}")
     else:
         print(f"OK: {memory}")

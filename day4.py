@@ -26,9 +26,9 @@
 
 def check_cpu(cpu):
 
-    if cpu>80:
+    if cpu > 80:
         print(f"CRITICAL: {cpu}")
-    elif cpu>60:
+    elif cpu > 60:
         print(f"WARNING: {cpu}")
     else:
         print(f"OK: {cpu}")
@@ -39,9 +39,9 @@ check_cpu(50)
 
 def check_memory(memory):
 
-    if memory>80:
+    if memory > 80:
         print(f"CRITICAL: {memory}")
-    elif memory>60:
+    elif memory > 60:
         print(f"WARNING: {memory}")
     else:
         print(f"OK: {memory}")
